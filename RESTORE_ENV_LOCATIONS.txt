@@ -1,0 +1,11 @@
+﻿Repository: lung_cancer_project
+Source folder: E:\My projects\lung_cancer_project
+Date: 2026-11-20 21:38:35
+
+Environment and credential files (restore to this exact repository-relative path):
+
+- .venv/Lib/site-packages/certifi/cacert.pem
+- .venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem
+- backend/.env
+
+Each path is relative to this repository root.
